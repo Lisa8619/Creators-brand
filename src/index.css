@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-beige: #F5F5DC;
+  --color-brand-brown: #8B5E3C;
+  --color-brand-gold: #D4AF37;
+  --color-brand-white: #FFFFFF;
+  --color-brand-dark: #2C1810;
+  --color-brand-cream: #FAF7F0;
+  
+  --font-display: "Outfit", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-cream text-brand-dark font-body;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight font-bold text-brand-dark;
+  }
+}
+
+@layer components {
+  .btn-premium {
+    @apply px-8 py-3 bg-brand-dark text-brand-gold font-bold rounded-full 
+           transition-all duration-300 hover:bg-brand-gold hover:text-brand-dark 
+           shadow-lg hover:shadow-brand-gold/20 active:scale-95;
+  }
+  
+  .card-luxury {
+    @apply bg-brand-white border border-brand-gold/10 rounded-2xl p-6 
+           shadow-sm hover:shadow-xl hover:shadow-brand-gold/5 
+           transition-all duration-500;
+  }
+}
